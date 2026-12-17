@@ -6,6 +6,52 @@
 	(paper "A4")
 	(lib_symbols)
 	(sheet
+		(at 1.27 0)
+		(size 294.64 208.28)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3ed1d057-83a9-4231-ad58-e75ab9a54433")
+		(property "Sheetname" "Fly"
+			(at 1.27 -0.7116 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 1.27 208.8646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "turret"
+				(path "/fb852224-d05e-476f-bbdb-2ff44019b233"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 69.85 62.23)
 		(size 19.05 12.7)
 		(exclude_from_sim no)
